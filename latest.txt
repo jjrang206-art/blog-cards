@@ -1,12 +1,5 @@
-https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/sharosu_1228/1-sign.png
-https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/sharosu_1228/2-vest.png
-https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/sharosu_1228/3-muffler.png
-https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/sharosu_1228/4-inside.png
-https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/sharosu_1228/5-hoodie.png
-https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/sharosu_1228/6-coat.png
-https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/sharosu_1228/7-zone.png
-https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/sharosu_1228/8-padding.png
-https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/sharosu_1228/9-coatroom.png
-https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/sharosu_1228/10-howto.png
-https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/sharosu_1228/11-pay.png
-https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/sharosu_1228/12-board.png
+https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/dispute_rule_1228/1-thumb.png
+https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/dispute_rule_1228/2-todo.png
+https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/dispute_rule_1228/3-reason.png
+https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/dispute_rule_1228/4-rail.png
+https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/dispute_rule_1228/5-more.png
