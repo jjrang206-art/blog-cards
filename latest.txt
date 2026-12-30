@@ -1,4 +1,5 @@
-https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/haemaji_1230/1-thumb.png
-https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/haemaji_1230/2-cancel.png
-https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/haemaji_1230/3-weather.png
-https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/haemaji_1230/4-check.png
+https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/kimmin_1230/1-thumb.png
+https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/kimmin_1230/2-scene.png
+https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/kimmin_1230/3-words.png
+https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/kimmin_1230/4-react.png
+https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/kimmin_1230/5-give.png
