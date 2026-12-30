@@ -1,4 +1,4 @@
-https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/mbcres_1230/1-thumb.png
-https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/mbcres_1230/2-list.png
-https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/mbcres_1230/3-past.png
-https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/mbcres_1230/4-winners.png
+https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/haemaji_1230/1-thumb.png
+https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/haemaji_1230/2-cancel.png
+https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/haemaji_1230/3-weather.png
+https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/haemaji_1230/4-check.png
