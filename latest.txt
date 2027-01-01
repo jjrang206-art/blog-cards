@@ -1,5 +1,5 @@
-https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/landtax_0101/1-thumb.png
-https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/landtax_0101/2-change.png
-https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/landtax_0101/3-calc.png
-https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/landtax_0101/4-rule.png
-https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/landtax_0101/5-docs.png
+https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/snumail_0101/1-thumb.png
+https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/snumail_0101/2-todo.png
+https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/snumail_0101/3-leak.png
+https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/snumail_0101/4-cases.png
+https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/snumail_0101/5-time.png
