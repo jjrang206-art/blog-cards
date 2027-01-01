@@ -1,5 +1,4 @@
-https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/volvo_0101/1-thumb.png
-https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/volvo_0101/2-items.png
-https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/volvo_0101/3-status.png
-https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/volvo_0101/4-care.png
-https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/volvo_0101/5-contact.png
+https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/lotteprice_0101/1-thumb.png
+https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/lotteprice_0101/2-snack.png
+https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/lotteprice_0101/3-food.png
+https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/lotteprice_0101/4-check.png
