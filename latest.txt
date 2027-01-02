@@ -1,5 +1,5 @@
-https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/gascap_0102/1-thumb.png
-https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/gascap_0102/2-timeline.png
-https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/gascap_0102/3-notes.png
-https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/gascap_0102/4-list.png
-https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/gascap_0102/5-dates.png
+https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/couple_0102/1-thumb.png
+https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/couple_0102/2-day.png
+https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/couple_0102/3-age.png
+https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/couple_0102/4-link.png
+https://raw.githubusercontent.com/jjrang206-art/blog-cards/main/couple_0102/5-check.png
